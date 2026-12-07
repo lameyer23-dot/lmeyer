@@ -91,6 +91,20 @@ h3{
 
 }
 
+#countdown {
+    background-color: #3E4B2F;
+    color: #18161A;
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+#timer {
+    font-size: 28px;
+}
+
 footer { background-color: #6D5B71;
        margin-left: 200px;
        padding: 20px;
