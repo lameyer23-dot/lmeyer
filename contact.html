@@ -6,6 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Contact page for the inn">
 <link href="styles/contacts_style.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="scripts/mapapi.js"></script>
+
 
 </head>
 <body>
@@ -29,8 +33,9 @@
 
 
 
-  <picture media="(min-width: 800px)">
-  <img  src="images/gemuetlich_inn.jpg" alt="Outside of Gemütlich Inn">
+  <picture>
+    <source media="(min-width: 800px)" srcset="large.jpg">
+    <img  src="images/gemuetlich_inn.jpg" alt="Outside of Gemütlich Inn">
   </picture>
 
 
@@ -38,6 +43,7 @@
 
   <p class="info">Our address:</p>
   <p class="info">Seestrasse 101, 8880 Walenstadt, Switzerland</p> 
+  <div id="map"></div>
   <p class="info">Our phone number:</p>
   <p class="info">248-434-5508</p>
   <p class="info">Our email:</p><a id="info" href="mailto:lameyer23@amarillocollege.com">lameyer23@amarillocollege.com</a>
