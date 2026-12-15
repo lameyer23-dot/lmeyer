@@ -40,4 +40,5 @@ body {
 
 ::-webkit-scrollbar {
     scroll-behavior: smooth;
+    scrollbar-width: 2px;
 }
